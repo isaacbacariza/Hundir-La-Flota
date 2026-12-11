@@ -28,8 +28,6 @@ public class tutorialRA4 {
         System.out.println("Comença el joc del vaixell!");
         do {
 
-            System.out.println("  A B C D");
-
             for (int i = 0; i < asteriscs.length; i++) {
                 System.out.print((i + 1) + " ");
 
