@@ -21,13 +21,13 @@ public class tutorialRA4 {
         int fila = (int) (Math.random() * 4);
         int columna = (int) (Math.random() * 4);
 
-        String lletres = " ABCD";
-
+String lletres = "ABCD";
         String vaixell = "" + lletres.charAt(columna) + (fila + 1);
 
         System.out.println("Comença el joc del vaixell!");
         do {
 
+System.out.println("A B C D");
             for (int i = 0; i < asteriscs.length; i++) {
                 System.out.print((i + 1) + " ");
 
