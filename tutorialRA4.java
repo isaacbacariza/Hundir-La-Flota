@@ -25,6 +25,7 @@ public class tutorialRA4 {
 
         String vaixell = "" + lletres.charAt(columna) + (fila + 1);
 
+        System.out.println("Comença el joc del vaixell!");
         do {
 
             System.out.println("  A B C D");
