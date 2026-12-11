@@ -21,7 +21,7 @@ public class tutorialRA4 {
         int fila = (int) (Math.random() * 4);
         int columna = (int) (Math.random() * 4);
 
-        String lletres = "ABCD";
+        String lletres = " ABCD";
 
         String vaixell = "" + lletres.charAt(columna) + (fila + 1);
 
