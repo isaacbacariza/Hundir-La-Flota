@@ -49,9 +49,14 @@ System.out.println("A B C D");
                     System.out.println("TOCAT I ENFONSAT. MOLT BÉ NANO!");
                     asteriscs[fila][columna] = "V";
 
-                } else {
-                    System.out.println(numvaixell + " = AIGUA");
-                }
+               } else {
+    int columnaTirada = numvaixell.charAt(0) - 'A';
+    int filaTirada = numvaixell.charAt(1) - '1';
+
+    asteriscs[filaTirada][columnaTirada] = "A";
+
+    System.out.println(numvaixell + " = AIGUA");
+}   
 
             } else {
                 System.out.println("Coordenada incorrecta");
